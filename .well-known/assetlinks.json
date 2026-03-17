@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.bankmade.osrs",
+    "sha256_cert_fingerprints": ["2B:DD:D3:E3:C3:7E:33:94:43:79:41:92:18:9B:D3:BA:E9:BC:64:8B:DD:CC:65:61:7A:55:05:77:B2:F0:E5:24"]
+  }
+}]
